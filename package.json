@@ -1,0 +1,16 @@
+{
+  "name": "infosys",
+  "version": "1.0.0",
+  "description": "Muestra informacion del Sistema Operativo",
+  "main": "info-sys.js",
+  "bin":{
+    "info-sys":"./info-sys.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["sistema", "cli", "nodejs", "info"],
+  "author": "RobySoft",
+  "license": "MIT",
+  "type": "commonjs"
+}
