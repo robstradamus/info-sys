@@ -10,8 +10,8 @@ console.log(`
 => Hostname: ${os.hostname()}
 => Sistema Operativo: ${os.type()} ${os.release()}
 => Arquitectura: ${os.arch()}
-=> Memoria Total: ${converToGB(os.totalmem())} GB
-=> Memoria Libre: ${converToGB(os.freemem())} GB
+=> Memoria RAM (Total): ${converToGB(os.totalmem())} GB
+=> Memoria RAM (Libre): ${converToGB(os.freemem())} GB
 => CPUs: ${os.cpus().length} (${os.cpus()[0].model})
 => Usuario Actual: ${os.userInfo().username}
 
